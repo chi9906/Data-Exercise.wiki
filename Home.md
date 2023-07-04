@@ -9,9 +9,6 @@ In comparison data warehouse , sereves as a spplocztion that is designed to only
 
 Some of the most beneficial outcomes of a data lake model  include ; removing data silos, storing data easily , and sets up staging for analytics processes. When data is housed in disjointed arrays of applications and platforms data can become siloed. Data lake makes all critical Buisness information accessible in a centralized location . Data lake also also for client based data formatting , removing the need for. clients to have to structure there data during the intake process. Lastly data lake sets the stage for essential data analytics to occur, because of the massive data pool accessible Buisness can use modern analytic processes to make decisive decisions. 
 
-**Explain serverless architecture.  What are its pros and cons? **
-
-· Serverless architecture is a approach in software design that allows developers the build and run services on top of infrastructure they do not need to manage themselves. Once deployed , server less apps respond to demand and automatically scale up and down when needed . Companies that get backend services from a nerveless vender is only charged based on their computation and do not have to reserve and pay for a bandwidth of servers , because of autoscaling. 
 
 
 
