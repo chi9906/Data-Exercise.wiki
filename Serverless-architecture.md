@@ -6,6 +6,6 @@ There are four true attributes to a server less model;
 * Scalable - Scaling up and down without client programming need 
 * Reliable - Built in high availability and fault tolerance 
 
-** Serverless computing advantages and disadvantages
+## Serverless computing advantages and disadvantages
 
 ![Slide2](https://github.com/chi9906/Data-Exercise/assets/70475422/060ff135-a432-43f7-88e5-51555212d968)
