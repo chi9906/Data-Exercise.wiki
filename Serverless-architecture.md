@@ -1,3 +1,4 @@
+## Serverless architecture
 Serverless architecture is a approach in software design that allows developers the build and run services on top of infrastructure they do not need to manage themselves. Once deployed , server less apps respond to demand and automatically scale up and down when needed . Companies that get backend services from a nerveless vender is only charged based on their computation and do not have to reserve and pay for a bandwidth of servers , because of autoscaling.
 
 There are four true attributes to a server less model;
