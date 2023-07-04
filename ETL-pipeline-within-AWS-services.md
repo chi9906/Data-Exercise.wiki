@@ -1,4 +1,4 @@
-Please provide a diagram for an ETL pipeline (e.g., Section 2) using serverless AWS services. Describe each component and its function within the **pipeline. **
+
 ![Slide3](https://github.com/chi9906/Data-Exercise/assets/70475422/98672f02-5a5e-4a08-a3d6-f0be351fa97d)
 
 1. The end user uploads a CSV file into the Amazon S3 bucket
