@@ -7,16 +7,3 @@ In comparison data warehouse , sereves as a spplocztion that is designed to only
 
 Some of the most beneficial outcomes of a data lake model  include ; removing data silos, storing data easily , and sets up staging for analytics processes. When data is housed in disjointed arrays of applications and platforms data can become siloed. Data lake makes all critical Buisness information accessible in a centralized location . Data lake also also for client based data formatting , removing the need for. clients to have to structure there data during the intake process. Lastly data lake sets the stage for essential data analytics to occur, because of the massive data pool accessible Buisness can use modern analytic processes to make decisive decisions. 
 
-
-
-
-
-
-
-**Please provide a diagram for an ETL pipeline (e.g., Section 2) using serverless AWS services. Describe each component and its function within the**
- **pipeline. **
-
-· 
-
-
-Describe modern MLOps and how organizations should be approaching management from a tool and system perspective. 
