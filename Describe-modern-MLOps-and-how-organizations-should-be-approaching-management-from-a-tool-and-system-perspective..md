@@ -1,0 +1,1 @@
+MLOps ( Machine Learning Operations ) is a set of practices for collaboration and communicating between data scientist and operations engineers . 
